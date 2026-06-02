@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>藍循同心・玩轉西遊 活動日報名</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#home" aria-label="返回首頁">
+        <span class="brand-mark">藍</span>
+        <span>
+          <strong>藍田循道衛理小學</strong>
+          <small>活動日報名系統</small>
+        </span>
+      </a>
+      <nav class="top-nav" aria-label="主要導覽">
+        <a href="#form-lingliang">藍田靈糧</a>
+        <a href="#form-kamlai">佛教金麗</a>
+        <a href="#stats">資料統計</a>
+      </nav>
+    </header>
+
+    <main>
+      <section id="home" class="view hero-view is-active" data-view>
+        <div class="hero-art" aria-hidden="true">
+          <div class="sun"></div>
+          <div class="cloud cloud-a"></div>
+          <div class="cloud cloud-b"></div>
+          <div class="mountain mountain-a"></div>
+          <div class="mountain mountain-b"></div>
+          <div class="palace"></div>
+          <div class="bridge"></div>
+          <div class="character-row">
+            <div class="hero-character monkey">
+              <span class="hat"></span>
+              <span class="face"></span>
+              <span class="staff"></span>
+            </div>
+            <div class="hero-character monk">
+              <span class="crown"></span>
+              <span class="face"></span>
+            </div>
+            <div class="hero-character pig">
+              <span class="ear left"></span>
+              <span class="ear right"></span>
+              <span class="face"></span>
+            </div>
+          </div>
+        </div>
+        <div class="hero-copy">
+          <p class="eyebrow">幼稚園親子活動日</p>
+          <h1>藍循同心・玩轉西遊</h1>
+          <p>
+            攤位闖關、體驗中華文化、認識西遊精神。請選擇幼稚園填寫獨立報名問卷。
+          </p>
+          <div class="hero-actions">
+            <a class="primary-action" href="#form-lingliang">藍田靈糧幼稚園</a>
+            <a class="primary-action alt" href="#form-kamlai">佛教金麗幼稚園</a>
+          </div>
+        </div>
+      </section>
+
+      <section id="form-lingliang" class="view form-view" data-view>
+        <div class="page-heading">
+          <p class="eyebrow">報名問卷</p>
+          <h2>藍田靈糧幼稚園</h2>
+          <p>請家長填妥以下資料，以便本校發送確認訊息及活動須知。</p>
+        </div>
+        <div class="form-shell">
+          <aside class="quest-panel" aria-hidden="true">
+            <div class="quest-badge">取經任務</div>
+            <div class="mini-scene">
+              <span class="mini-cloud"></span>
+              <span class="mini-staff"></span>
+              <span class="mini-flame"></span>
+              <span class="mini-scroll"></span>
+            </div>
+            <ul>
+              <li>攤位闖關</li>
+              <li>體驗中華文化</li>
+              <li>認識西遊精神</li>
+            </ul>
+          </aside>
+          <form class="signup-form" data-school="藍田靈糧幼稚園" data-poster="assets/lamtin-lingliang-poster.jpg">
+            <div class="field-grid"></div>
+          </form>
+        </div>
+      </section>
+
+      <section id="form-kamlai" class="view form-view" data-view>
+        <div class="page-heading">
+          <p class="eyebrow">報名問卷</p>
+          <h2>佛教金麗幼稚園</h2>
+          <p>請家長填妥以下資料，以便本校發送確認訊息及活動須知。</p>
+        </div>
+        <div class="form-shell reverse">
+          <aside class="quest-panel red" aria-hidden="true">
+            <div class="quest-badge">西遊同行</div>
+            <div class="mini-scene">
+              <span class="mini-cloud"></span>
+              <span class="mini-staff"></span>
+              <span class="mini-flame"></span>
+              <span class="mini-scroll"></span>
+            </div>
+            <ul>
+              <li>攤位闖關</li>
+              <li>體驗中華文化</li>
+              <li>認識西遊精神</li>
+            </ul>
+          </aside>
+          <form class="signup-form" data-school="佛教金麗幼稚園" data-poster="assets/buddhist-kam-lai-poster.jpg">
+            <div class="field-grid"></div>
+          </form>
+        </div>
+      </section>
+
+      <section id="stats" class="view stats-view" data-view>
+        <div class="page-heading">
+          <p class="eyebrow">問卷資料統計</p>
+          <h2>活動日報名紀錄</h2>
+          <p>此頁整理目前瀏覽器已收到的問卷資料，可匯出為 Excel 檔案。</p>
+        </div>
+
+        <div class="stats-toolbar">
+          <label>
+            <span>幼稚園</span>
+            <select id="schoolFilter">
+              <option value="all">全部</option>
+              <option value="藍田靈糧幼稚園">藍田靈糧幼稚園</option>
+              <option value="佛教金麗幼稚園">佛教金麗幼稚園</option>
+            </select>
+          </label>
+          <button id="exportXls" class="icon-button" type="button" title="輸出 XLS">
+            <span aria-hidden="true">⇩</span>
+            輸出 XLS
+          </button>
+          <button id="clearData" class="icon-button danger" type="button" title="清除資料">
+            <span aria-hidden="true">×</span>
+            清除資料
+          </button>
+        </div>
+
+        <div class="summary-grid" id="summaryGrid"></div>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>提交時間</th>
+                <th>幼稚園</th>
+                <th>學生姓名</th>
+                <th>性別</th>
+                <th>班級</th>
+                <th>電話</th>
+                <th>電郵</th>
+                <th>家長人數</th>
+                <th>其他兒童</th>
+                <th>報讀意願</th>
+              </tr>
+            </thead>
+            <tbody id="responsesTable"></tbody>
+          </table>
+        </div>
+      </section>
+    </main>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
